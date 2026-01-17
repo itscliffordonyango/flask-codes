@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Meme Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #121212;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+```
+    .container {
+        max-width: 800px;
+        width: 90%;
+        background: #1e1e1e;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+    }
+
+    .subreddit {
+        font-size: 0.9rem;
+        color: #bbbbbb;
+        margin-bottom: 15px;
+    }
+
+    img {
+        max-width: 100%;
+        border-radius: 8px;
+    }
+
+    .refresh {
+        margin-top: 20px;
+    }
+
+    .refresh a {
+        text-decoration: none;
+        background: #ff4500;
+        color: white;
+        padding: 10px 18px;
+        border-radius: 5px;
+        font-weight: bold;
+        transition: background 0.3s ease;
+    }
+
+    .refresh a:hover {
+        background: #e03e00;
+    }
+</style>
+```
+
+</head>
+<body>
+    <div class="container">
+        <h1>Random Meme 😂</h1>
+        <div class="subreddit">From r/{{ subreddit }}</div>
+
+```
+    <img src="{{ meme_pic }}" alt="Random Meme">
+
+    <div class="refresh">
+        <a href="/">Get Another Meme</a>
+    </div>
+</div>
+```
+
+</body>
+</html>
